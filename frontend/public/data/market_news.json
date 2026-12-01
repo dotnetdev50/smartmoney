@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T04:25:49.2528289+00:00",
+  "generated_at_utc": "2026-12-01T15:18:07.8316002+00:00",
   "lookback_hours": 168,
   "items": [
     {
@@ -8,11 +8,11 @@
       "category": "MonetaryMacro",
       "impact": "High",
       "sentiment": "Neutral",
-      "headline": "Money Market Operations as on November 30, 2026",
+      "headline": "Developments in India\u2019s Balance of Payments during the Second Quarter (July-September) of 2026-27",
       "why_it_matters": "Could affect rates, banking liquidity, bond yields and rate-sensitive sectors.",
       "source": "RBI",
-      "published_at_utc": "2026-12-01T03:30:00+00:00",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64088"
+      "published_at_utc": "2026-12-01T12:00:00+00:00",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64095"
     },
     {
       "rank": 2,
@@ -20,11 +20,11 @@
       "category": "MonetaryMacro",
       "impact": "High",
       "sentiment": "Neutral",
-      "headline": "Change of Name of Andhra Pradesh Regional Office to Amaravati Regional Office",
+      "headline": "Sources of Variation in India\u2019s Foreign Exchange Reserves  during April-September 2026",
       "why_it_matters": "Could affect rates, banking liquidity, bond yields and rate-sensitive sectors.",
       "source": "RBI",
-      "published_at_utc": "2026-12-01T03:30:00+00:00",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64087"
+      "published_at_utc": "2026-12-01T12:00:00+00:00",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64094"
     },
     {
       "rank": 3,
@@ -32,11 +32,11 @@
       "category": "IndiaPolicyRegulation",
       "impact": "High",
       "sentiment": "Neutral",
-      "headline": "FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)",
+      "headline": "Shri Santosh Kumar Shukla takes charge as Executive Director, SEBI",
       "why_it_matters": "Could affect market structure, derivatives positioning or investor behavior.",
       "source": "SEBI",
-      "published_at_utc": "2026-11-26T18:30:00+00:00",
-      "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html"
+      "published_at_utc": "2026-11-30T18:30:00+00:00",
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/shri-santosh-kumar-shukla-takes-charge-as-executive-director-sebi_106020.html"
     },
     {
       "rank": 4,
@@ -44,11 +44,11 @@
       "category": "IndiaPolicyRegulation",
       "impact": "High",
       "sentiment": "Mixed",
-      "headline": "Half-yearly review of -Significant Indices- under SEBI (Index Providers) Regulations, 2024",
+      "headline": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
       "why_it_matters": "Could affect market structure, derivatives positioning or investor behavior.",
       "source": "SEBI",
-      "published_at_utc": "2026-11-24T18:30:00+00:00",
-      "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/half-yearly-review-of-significant-indices-under-sebi-index-providers-regulations-2024_105853.html"
+      "published_at_utc": "2026-11-30T18:30:00+00:00",
+      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html"
     }
   ]
 }
