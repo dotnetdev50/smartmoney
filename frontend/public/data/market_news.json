@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-02T04:25:46.4197017+00:00",
+  "generated_at_utc": "2026-12-02T15:18:24.1096853+00:00",
   "lookback_hours": 168,
   "items": [
     {
@@ -7,24 +7,24 @@
       "scope": "India",
       "category": "MonetaryMacro",
       "impact": "High",
-      "sentiment": "Neutral",
-      "headline": "Money Market Operations as on December 01, 2026",
+      "sentiment": "Mixed",
+      "headline": "RBI invites public comments on the Draft \u201CReserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026\u201D",
       "why_it_matters": "Could affect rates, banking liquidity, bond yields and rate-sensitive sectors.",
       "source": "RBI",
-      "published_at_utc": "2026-12-02T03:30:00+00:00",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64097"
+      "published_at_utc": "2026-12-02T14:25:00+00:00",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107"
     },
     {
       "rank": 2,
       "scope": "India",
       "category": "MonetaryMacro",
       "impact": "High",
-      "sentiment": "Neutral",
-      "headline": "Developments in India\u2019s Balance of Payments during the Second Quarter (July-September) of 2026-27",
+      "sentiment": "Mixed",
+      "headline": "RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs",
       "why_it_matters": "Could affect rates, banking liquidity, bond yields and rate-sensitive sectors.",
       "source": "RBI",
-      "published_at_utc": "2026-12-01T12:00:00+00:00",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64095"
+      "published_at_utc": "2026-12-02T13:30:00+00:00",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64105"
     },
     {
       "rank": 3,
