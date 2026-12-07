@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-07T04:23:32.2403353+00:00",
+  "generated_at_utc": "2026-12-07T15:16:33.0990185+00:00",
   "lookback_hours": 168,
   "items": [
     {
@@ -7,27 +7,39 @@
       "scope": "India",
       "category": "MonetaryMacro",
       "impact": "High",
-      "sentiment": "Neutral",
-      "headline": "Money Market Operations as on December 04, 2026",
+      "sentiment": "Positive",
+      "headline": "Auction of Government of India Dated Security",
       "why_it_matters": "Could affect rates, banking liquidity, bond yields and rate-sensitive sectors.",
       "source": "RBI",
-      "published_at_utc": "2026-12-07T03:30:00+00:00",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64133"
+      "published_at_utc": "2026-12-07T13:05:00+00:00",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64141"
     },
     {
       "rank": 2,
       "scope": "India",
       "category": "MonetaryMacro",
       "impact": "High",
-      "sentiment": "Mixed",
-      "headline": "RBI invites public comments on the draft Framework for Issuance of Bonds by banks",
+      "sentiment": "Neutral",
+      "headline": "RBI releases data on ECB / FCCB / RDB for October 2026",
       "why_it_matters": "Could affect rates, banking liquidity, bond yields and rate-sensitive sectors.",
       "source": "RBI",
-      "published_at_utc": "2026-12-04T13:50:00+00:00",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132"
+      "published_at_utc": "2026-12-07T09:30:00+00:00",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64139"
     },
     {
       "rank": 3,
+      "scope": "India",
+      "category": "IndiaPolicyRegulation",
+      "impact": "High",
+      "sentiment": "Neutral",
+      "headline": "Appeal  No. 7171 of 2026 filed by Varun Chikhale",
+      "why_it_matters": "Could affect market structure, derivatives positioning or investor behavior.",
+      "source": "SEBI",
+      "published_at_utc": "2026-12-03T18:30:00+00:00",
+      "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal No. 7171 of 2026_p.pdf"
+    },
+    {
+      "rank": 4,
       "scope": "India",
       "category": "IndiaPolicyRegulation",
       "impact": "High",
@@ -37,18 +49,6 @@
       "source": "SEBI",
       "published_at_utc": "2026-12-03T18:30:00+00:00",
       "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html"
-    },
-    {
-      "rank": 4,
-      "scope": "India",
-      "category": "IndiaPolicyRegulation",
-      "impact": "High",
-      "sentiment": "Mixed",
-      "headline": "Review of Framework related to exit offer in case of change in sponsor for REITs\u200B",
-      "why_it_matters": "Could affect market structure, derivatives positioning or investor behavior.",
-      "source": "SEBI",
-      "published_at_utc": "2026-12-02T18:30:00+00:00",
-      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html"
     }
   ]
 }
