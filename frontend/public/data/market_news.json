@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T04:24:01.9465285+00:00",
+  "generated_at_utc": "2026-12-10T16:17:52.1633526+00:00",
   "lookback_hours": 168,
   "items": [
     {
@@ -8,26 +8,38 @@
       "category": "MonetaryMacro",
       "impact": "High",
       "sentiment": "Neutral",
-      "headline": "Money Market Operations as on December 09, 2026",
+      "headline": "Final Directions on Concentration Norms of RCBs",
       "why_it_matters": "Could affect rates, banking liquidity, bond yields and rate-sensitive sectors.",
       "source": "RBI",
-      "published_at_utc": "2026-12-10T03:30:00+00:00",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64163"
+      "published_at_utc": "2026-12-10T12:30:00+00:00",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173"
     },
     {
       "rank": 2,
       "scope": "India",
       "category": "MonetaryMacro",
       "impact": "High",
-      "sentiment": "Mixed",
-      "headline": "Second Meeting of Payments Regulatory Board",
+      "sentiment": "Neutral",
+      "headline": "Developments in India\u2019s Balance of Payments for the Month of October 2026",
       "why_it_matters": "Could affect rates, banking liquidity, bond yields and rate-sensitive sectors.",
       "source": "RBI",
-      "published_at_utc": "2026-12-09T13:00:00+00:00",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162"
+      "published_at_utc": "2026-12-10T12:00:00+00:00",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172"
     },
     {
       "rank": 3,
+      "scope": "India",
+      "category": "IndiaPolicyRegulation",
+      "impact": "High",
+      "sentiment": "Neutral",
+      "headline": "List of Properties of Pancard Clubs Limited group",
+      "why_it_matters": "Could affect market structure, derivatives positioning or investor behavior.",
+      "source": "SEBI",
+      "published_at_utc": "2026-12-09T18:30:00+00:00",
+      "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/list of properties of Pancard_p.pdf"
+    },
+    {
+      "rank": 4,
       "scope": "India",
       "category": "IndiaPolicyRegulation",
       "impact": "High",
@@ -37,18 +49,6 @@
       "source": "SEBI",
       "published_at_utc": "2026-12-07T18:30:00+00:00",
       "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html"
-    },
-    {
-      "rank": 4,
-      "scope": "India",
-      "category": "IndiaPolicyRegulation",
-      "impact": "High",
-      "sentiment": "Mixed",
-      "headline": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
-      "why_it_matters": "Could affect market structure, derivatives positioning or investor behavior.",
-      "source": "SEBI",
-      "published_at_utc": "2026-12-07T18:30:00+00:00",
-      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html"
     }
   ]
 }
