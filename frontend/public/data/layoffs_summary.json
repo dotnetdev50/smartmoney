@@ -1,9 +1,9 @@
 {
   "year": 2026,
-  "employees_laid_off": 162998,
-  "companies_with_layoffs": 393,
-  "layoff_events": 465,
-  "retrieved_at_utc": "2026-12-09T16:08:02.213Z",
+  "employees_laid_off": 163748,
+  "companies_with_layoffs": 395,
+  "layoff_events": 469,
+  "retrieved_at_utc": "2026-12-10T04:13:26.830Z",
   "source": "layoffs.fyi",
   "source_url": "https://layoffs.fyi/2026-layoffs/"
 }
