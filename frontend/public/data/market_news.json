@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T16:17:52.1633526+00:00",
+  "generated_at_utc": "2026-12-11T04:24:00.9373912+00:00",
   "lookback_hours": 168,
   "items": [
     {
@@ -8,11 +8,11 @@
       "category": "MonetaryMacro",
       "impact": "High",
       "sentiment": "Neutral",
-      "headline": "Final Directions on Concentration Norms of RCBs",
+      "headline": "Result of Underwriting Auction conducted on December 11, 2026",
       "why_it_matters": "Could affect rates, banking liquidity, bond yields and rate-sensitive sectors.",
       "source": "RBI",
-      "published_at_utc": "2026-12-10T12:30:00+00:00",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173"
+      "published_at_utc": "2026-12-11T04:15:00+00:00",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64176"
     },
     {
       "rank": 2,
@@ -20,11 +20,11 @@
       "category": "MonetaryMacro",
       "impact": "High",
       "sentiment": "Neutral",
-      "headline": "Developments in India\u2019s Balance of Payments for the Month of October 2026",
+      "headline": "Money Market Operations as on December 10, 2026",
       "why_it_matters": "Could affect rates, banking liquidity, bond yields and rate-sensitive sectors.",
       "source": "RBI",
-      "published_at_utc": "2026-12-10T12:00:00+00:00",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172"
+      "published_at_utc": "2026-12-11T03:30:00+00:00",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64175"
     },
     {
       "rank": 3,
