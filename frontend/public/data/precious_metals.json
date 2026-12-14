@@ -1,31 +1,31 @@
 {
-  "retrieved_at_utc": "2026-12-14T15:36:24.772Z",
+  "retrieved_at_utc": "2026-12-14T16:07:54.278Z",
   "source": "Alpha Vantage",
   "source_url": "https://www.alphavantage.co/documentation/#gold-silver-spot",
   "provider": "Alpha Vantage",
   "asOf": "2026-12-14",
   "stale": false,
-  "usd_inr_rate": 92.17579974,
+  "usd_inr_rate": 92.15279547,
   "usd_inr_as_of": "2026-12-14",
   "fx_source_url": "https://www.alphavantage.co/documentation/#currency-exchange",
   "gold": {
     "symbol": "XAU",
     "name": "Gold",
-    "price_usd": 3679.247608581,
+    "price_usd": 3675.9273078023,
     "unit": "USD/troy ounce",
     "as_of_date": "2026-12-14",
     "series_id": "GOLD",
     "series_url": "https://www.alphavantage.co/documentation/#gold-silver-spot",
-    "price_inr_10g": 109035.27
+    "price_inr_10g": 108909.68
   },
   "silver": {
     "symbol": "XAG",
     "name": "Silver",
-    "price_usd": 42.4850243582,
+    "price_usd": 42.3521325796,
     "unit": "USD/troy ounce",
     "as_of_date": "2026-12-14",
     "series_id": "SILVER",
     "series_url": "https://www.alphavantage.co/documentation/#gold-silver-spot",
-    "price_inr_10g": 1259.05
+    "price_inr_10g": 1254.8
   }
 }
