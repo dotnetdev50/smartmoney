@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-21T04:21:29.1552148+00:00",
+  "generated_at_utc": "2026-12-21T15:15:21.5489301+00:00",
   "lookback_hours": 168,
   "items": [
     {
@@ -8,23 +8,23 @@
       "category": "MonetaryMacro",
       "impact": "High",
       "sentiment": "Neutral",
-      "headline": "Money Market Operations as on December 18, 2026",
+      "headline": "34\u003Csup\u003Eth\u003C/sup\u003E Meeting of the FSDC Sub-Committee",
       "why_it_matters": "Could affect rates, banking liquidity, bond yields and rate-sensitive sectors.",
       "source": "RBI",
-      "published_at_utc": "2026-12-21T03:30:00+00:00",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64226"
+      "published_at_utc": "2026-12-21T14:20:00+00:00",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233"
     },
     {
       "rank": 2,
       "scope": "India",
       "category": "MonetaryMacro",
       "impact": "High",
-      "sentiment": "Neutral",
-      "headline": "171\u003Csup\u003Est\u003C/sup\u003E Special SLBC Meeting for the State of Rajasthan",
+      "sentiment": "Positive",
+      "headline": "Auction of Government of India Dated Securities",
       "why_it_matters": "Could affect rates, banking liquidity, bond yields and rate-sensitive sectors.",
       "source": "RBI",
-      "published_at_utc": "2026-12-19T11:55:00+00:00",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225"
+      "published_at_utc": "2026-12-21T12:25:00+00:00",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64231"
     },
     {
       "rank": 3,
@@ -32,11 +32,11 @@
       "category": "IndiaPolicyRegulation",
       "impact": "High",
       "sentiment": "Neutral",
-      "headline": "Common Advertisement Code for Specified SEBI Regulated Entities",
+      "headline": "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate",
       "why_it_matters": "Could affect market structure, derivatives positioning or investor behavior.",
       "source": "SEBI",
-      "published_at_utc": "2026-12-17T18:30:00+00:00",
-      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/common-advertisement-code-for-specified-sebi-regulated-entities_106360.html"
+      "published_at_utc": "2026-12-20T18:30:00+00:00",
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html"
     },
     {
       "rank": 4,
@@ -44,11 +44,11 @@
       "category": "IndiaPolicyRegulation",
       "impact": "High",
       "sentiment": "Neutral",
-      "headline": "Order in respect of Vijay Chemical Industries India P Ltd issued under RC-3747 of 2021 drawn against Chromatic India Ltd",
+      "headline": "Judgment dated 18.12.2026 passed by the Hon\u2019ble SEBI Special Court, Mumbai in SEBI Special Case No. 35 of 2015 \u2013 SEBI v Prakash Fotran Softech Ltd and Anr.",
       "why_it_matters": "Could affect market structure, derivatives positioning or investor behavior.",
       "source": "SEBI",
-      "published_at_utc": "2026-12-16T18:30:00+00:00",
-      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/order-in-respect-of-vijay-chemical-industries-india-p-ltd-issued-under-rc-3747-of-2021-drawn-against-chromatic-india-ltd_106357.html"
+      "published_at_utc": "2026-12-17T18:30:00+00:00",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/judgment-dated-18-12-2026-passed-by-the-hon-ble-sebi-special-court-mumbai-in-sebi-special-case-no-35-of-2015-sebi-v-prakash-fotran-softech-ltd-and-anr-_106403.html"
     },
     {
       "rank": 5,

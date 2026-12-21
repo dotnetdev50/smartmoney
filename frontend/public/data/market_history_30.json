@@ -1,15 +1,5 @@
 [
   {
-    "date": "2026-11-19",
-    "final_score": 26.033407880773957,
-    "regime": "SHOCK"
-  },
-  {
-    "date": "2026-11-20",
-    "final_score": 4.161864555718648,
-    "regime": "SHOCK"
-  },
-  {
     "date": "2026-11-23",
     "final_score": -6.767499669081283,
     "regime": "SHOCK"
@@ -103,5 +93,10 @@
     "date": "2026-12-18",
     "final_score": 33.24925439191419,
     "regime": "SHOCK"
+  },
+  {
+    "date": "2026-12-21",
+    "final_score": -28.631537009401043,
+    "regime": "NORMAL"
   }
 ]
