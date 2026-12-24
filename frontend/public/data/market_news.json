@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T04:21:21.1591901+00:00",
+  "generated_at_utc": "2026-12-24T15:15:18.4743654+00:00",
   "lookback_hours": 168,
   "items": [
     {
@@ -7,12 +7,12 @@
       "scope": "India",
       "category": "MonetaryMacro",
       "impact": "High",
-      "sentiment": "Neutral",
-      "headline": "Money Market Operations as on December 23, 2026",
+      "sentiment": "Positive",
+      "headline": "RBI Bulletin \u2013 December 2026",
       "why_it_matters": "Could affect rates, banking liquidity, bond yields and rate-sensitive sectors.",
       "source": "RBI",
-      "published_at_utc": "2026-12-24T03:30:00+00:00",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247"
+      "published_at_utc": "2026-12-24T12:50:00+00:00",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254"
     },
     {
       "rank": 2,
@@ -20,11 +20,11 @@
       "category": "MonetaryMacro",
       "impact": "High",
       "sentiment": "Neutral",
-      "headline": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+      "headline": "Reserve Money and Money Supply for the fortnight ended on December 15, 2026",
       "why_it_matters": "Could affect rates, banking liquidity, bond yields and rate-sensitive sectors.",
       "source": "RBI",
-      "published_at_utc": "2026-12-23T08:25:00+00:00",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245"
+      "published_at_utc": "2026-12-24T11:35:00+00:00",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252"
     },
     {
       "rank": 3,
