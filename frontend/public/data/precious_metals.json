@@ -1,11 +1,11 @@
 {
-  "retrieved_at_utc": "2026-12-25T04:10:48.658Z",
+  "retrieved_at_utc": "2026-12-25T15:04:33.356Z",
   "source": "Alpha Vantage",
   "source_url": "https://www.alphavantage.co/documentation/#gold-silver-spot",
   "provider": "Alpha Vantage",
   "asOf": "2026-12-25",
   "stale": false,
-  "usd_inr_rate": 92.93669542,
+  "usd_inr_rate": 92.93333411,
   "usd_inr_as_of": "2026-12-25",
   "fx_source_url": "https://www.alphavantage.co/documentation/#currency-exchange",
   "gold": {
@@ -16,7 +16,7 @@
     "as_of_date": "2026-12-25",
     "series_id": "GOLD",
     "series_url": "https://www.alphavantage.co/documentation/#gold-silver-spot",
-    "price_inr_10g": 108666.42
+    "price_inr_10g": 108662.49
   },
   "silver": {
     "symbol": "XAG",
@@ -26,6 +26,6 @@
     "as_of_date": "2026-12-25",
     "series_id": "SILVER",
     "series_url": "https://www.alphavantage.co/documentation/#gold-silver-spot",
-    "price_inr_10g": 1273.55
+    "price_inr_10g": 1273.51
   }
 }
