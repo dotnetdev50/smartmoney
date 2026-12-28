@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T04:23:07.1272645+00:00",
+  "generated_at_utc": "2026-12-28T15:15:34.4587951+00:00",
   "lookback_hours": 168,
   "items": [
     {
@@ -7,24 +7,24 @@
       "scope": "India",
       "category": "MonetaryMacro",
       "impact": "High",
-      "sentiment": "Neutral",
-      "headline": "Money Market Operations as on December 24, 2026",
+      "sentiment": "Positive",
+      "headline": "Auction of Government of India Dated Securities",
       "why_it_matters": "Could affect rates, banking liquidity, bond yields and rate-sensitive sectors.",
       "source": "RBI",
-      "published_at_utc": "2026-12-28T03:30:00+00:00",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64257"
+      "published_at_utc": "2026-12-28T12:20:00+00:00",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271"
     },
     {
       "rank": 2,
       "scope": "India",
       "category": "MonetaryMacro",
       "impact": "High",
-      "sentiment": "Positive",
-      "headline": "RBI Bulletin \u2013 December 2026",
+      "sentiment": "Neutral",
+      "headline": "Conversion/Switch of State Government Securities",
       "why_it_matters": "Could affect rates, banking liquidity, bond yields and rate-sensitive sectors.",
       "source": "RBI",
-      "published_at_utc": "2026-12-24T12:50:00+00:00",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254"
+      "published_at_utc": "2026-12-28T12:10:00+00:00",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270"
     },
     {
       "rank": 3,
@@ -49,18 +49,6 @@
       "source": "SEBI",
       "published_at_utc": "2026-12-21T18:30:00+00:00",
       "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html"
-    },
-    {
-      "rank": 5,
-      "scope": "Global",
-      "category": "NaturalDisaster",
-      "impact": "Low",
-      "sentiment": "Neutral",
-      "headline": "Earthquake in China",
-      "why_it_matters": "Could affect regional supply, infrastructure or risk sentiment if disruption is material.",
-      "source": "GDACS",
-      "published_at_utc": "2026-12-26T08:58:07+00:00",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1584449\u0026episodeid=1754545\u0026eventtype=EQ"
     }
   ]
 }
