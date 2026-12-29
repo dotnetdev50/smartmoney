@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T04:31:50.6227202+00:00",
+  "generated_at_utc": "2026-12-29T15:15:27.7955214+00:00",
   "lookback_hours": 168,
   "items": [
     {
@@ -7,27 +7,39 @@
       "scope": "India",
       "category": "MonetaryMacro",
       "impact": "High",
-      "sentiment": "Neutral",
-      "headline": "Money Market Operations as on December 28, 2026",
+      "sentiment": "Mixed",
+      "headline": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies \u2013 Branch Authorisation) Second Amendment Directions",
       "why_it_matters": "Could affect rates, banking liquidity, bond yields and rate-sensitive sectors.",
       "source": "RBI",
-      "published_at_utc": "2026-12-29T03:30:00+00:00",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272"
+      "published_at_utc": "2026-12-29T11:40:00+00:00",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278"
     },
     {
       "rank": 2,
       "scope": "India",
       "category": "MonetaryMacro",
       "impact": "High",
-      "sentiment": "Positive",
-      "headline": "Auction of Government of India Dated Securities",
+      "sentiment": "Neutral",
+      "headline": "State Government Securities - Full Auction Result",
       "why_it_matters": "Could affect rates, banking liquidity, bond yields and rate-sensitive sectors.",
       "source": "RBI",
-      "published_at_utc": "2026-12-28T12:20:00+00:00",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271"
+      "published_at_utc": "2026-12-29T11:20:00+00:00",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64277"
     },
     {
       "rank": 3,
+      "scope": "India",
+      "category": "IndiaPolicyRegulation",
+      "impact": "High",
+      "sentiment": "Neutral",
+      "headline": "Advertisement Code for Online Bond Platform Providers (OBPPs)",
+      "why_it_matters": "Could affect market structure, derivatives positioning or investor behavior.",
+      "source": "SEBI",
+      "published_at_utc": "2026-12-28T18:30:00+00:00",
+      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html"
+    },
+    {
+      "rank": 4,
       "scope": "India",
       "category": "IndiaPolicyRegulation",
       "impact": "High",

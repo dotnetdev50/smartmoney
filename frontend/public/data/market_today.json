@@ -1,155 +1,155 @@
 {
   "index": "NIFTY",
-  "date": "2026-12-28",
-  "final_score": 8.71749633537201,
+  "date": "2026-12-29",
+  "final_score": -0.217398048080071,
   "regime": "SHOCK",
-  "shock_score": 2.2822424201779046,
+  "shock_score": 2.0120460016123825,
   "participants": [
     {
       "name": "DII",
-      "bias": -0.5376132593417591,
+      "bias": -0.7431227519384386,
       "label": "Mild Bearish"
     },
     {
       "name": "FII",
-      "bias": 0.1572300063276385,
-      "label": "Neutral"
-    },
-    {
-      "name": "PRO",
-      "bias": 1.0395251082273684,
+      "bias": 1.2072933230503788,
       "label": "Bullish"
     },
     {
+      "name": "PRO",
+      "bias": -0.8681679208753575,
+      "label": "Mild Bearish"
+    },
+    {
       "name": "RETAIL",
-      "bias": -0.9243327569006003,
+      "bias": -0.7819037038124231,
       "label": "Mild Bearish"
     }
   ],
   "bias_Label": "Neutral",
   "strength": "Neutral",
-  "explanation": "Composite bias is neutral, with neutral strength (\u002B8.7). The model classification is Shock regime with ShockScore 2.3. PRO is the largest weighted participant driver, with puts contributing most to the aggregate score. Smart participants and Retail are positioned in opposite directions (divergence 1.46); DII opposes Smart positioning, and participant contributions are mixed.",
-  "pcr": 0.933,
+  "explanation": "Composite bias is neutral, with neutral strength (-0.2). The model classification is Shock regime with ShockScore 2.0. FII is the largest weighted participant driver, with calls contributing most to the aggregate score. Smart participants and Retail are positioned in opposite directions (divergence 1.10); DII opposes Smart positioning, and participant contributions are mixed.",
+  "pcr": 0.7693,
   "vix": null,
-  "pcr_volume": 1.0172,
-  "banknifty_pcr": 1.1075,
-  "banknifty_pcr_volume": 0.9764,
+  "pcr_volume": 0.9748,
+  "banknifty_pcr": 0.7774,
+  "banknifty_pcr_volume": 1.0813,
   "participant_activity": [
     {
       "participant": "FII",
       "instrument": "Futures",
-      "net_oi_change": -4746,
-      "vs_yesterday_pct": -4.27
+      "net_oi_change": 30786,
+      "vs_yesterday_pct": 26.54
     },
     {
       "participant": "FII",
       "instrument": "Calls",
-      "net_oi_change": 40029,
-      "vs_yesterday_pct": 18.75
+      "net_oi_change": -5524,
+      "vs_yesterday_pct": -3.18
     },
     {
       "participant": "FII",
       "instrument": "Puts",
-      "net_oi_change": 146541,
-      "vs_yesterday_pct": 38.42
+      "net_oi_change": -75702,
+      "vs_yesterday_pct": -32.23
     },
     {
       "participant": "DII",
       "instrument": "Futures",
-      "net_oi_change": 567,
-      "vs_yesterday_pct": 4.19
+      "net_oi_change": -7185,
+      "vs_yesterday_pct": -50.92
     },
     {
       "participant": "DII",
       "instrument": "Calls",
-      "net_oi_change": -1476,
-      "vs_yesterday_pct": -22.72
+      "net_oi_change": -3238,
+      "vs_yesterday_pct": -64.49
     },
     {
       "participant": "DII",
       "instrument": "Puts",
-      "net_oi_change": -5844,
-      "vs_yesterday_pct": -12.62
+      "net_oi_change": 8834,
+      "vs_yesterday_pct": 16.94
     },
     {
       "participant": "PRO",
       "instrument": "Futures",
-      "net_oi_change": 5676,
-      "vs_yesterday_pct": 23.49
+      "net_oi_change": -13614,
+      "vs_yesterday_pct": -73.63
     },
     {
       "participant": "PRO",
       "instrument": "Calls",
-      "net_oi_change": 64312,
-      "vs_yesterday_pct": 2087.37
+      "net_oi_change": -28152,
+      "vs_yesterday_pct": -45.98
     },
     {
       "participant": "PRO",
       "instrument": "Puts",
-      "net_oi_change": 150838,
-      "vs_yesterday_pct": 68.91
+      "net_oi_change": -49364,
+      "vs_yesterday_pct": -72.53
     }
   ],
-  "smart_bias": 0.5353564785703799,
-  "retail_bias": -0.9243327569006003,
-  "dii_bias": -0.5376132593417591,
-  "smart_retail_divergence": 1.4596892354709803,
-  "smart_dii_divergence": 1.072969737912139,
+  "smart_bias": 0.3178099327964919,
+  "retail_bias": -0.7819037038124231,
+  "dii_bias": -0.7431227519384386,
+  "smart_retail_divergence": 1.099713636608915,
+  "smart_dii_divergence": 1.0609326847349305,
   "smart_retail_state": "SmartBullRetailBear",
   "decomposition": {
     "participant_contributions": [
       {
         "name": "FII",
-        "contribution": 0.06289200253105541
+        "contribution": 0.48291732922015157
       },
       {
         "name": "PRO",
-        "contribution": 0.3118575324682105
+        "contribution": -0.26045037626260725
       },
       {
         "name": "DII",
-        "contribution": -0.10752265186835182
+        "contribution": -0.1486245503876877
       },
       {
         "name": "RETAIL",
-        "contribution": -0.09243327569006005
+        "contribution": -0.07819037038124232
       }
     ],
-    "main_participant_driver": "PRO",
+    "main_participant_driver": "FII",
     "indicator_contributions": [
       {
         "name": "Futures",
-        "contribution": 0.04010249994849194
+        "contribution": 0.005535988354490734
       },
       {
         "name": "Puts",
-        "contribution": 0.1316223540084879
+        "contribution": 0.0653652631979372
       },
       {
         "name": "Calls",
-        "contribution": 0.003068753483874167
+        "contribution": -0.07524921936381364
       }
     ],
-    "main_indicator_driver": "Puts",
+    "main_indicator_driver": "Calls",
     "participant_counts": {
-      "positive": 2,
-      "negative": 2,
+      "positive": 1,
+      "negative": 3,
       "zero": 0
     },
     "indicator_counts": {
-      "positive": 3,
-      "negative": 0,
+      "positive": 2,
+      "negative": 1,
       "zero": 0
     },
-    "participant_concentration": 0.5426388868487784,
+    "participant_concentration": 0.49775920136387924,
     "participant_alignment": "Mixed",
-    "indicator_alignment": "Aligned",
+    "indicator_alignment": "Mixed",
     "dii_smart_relationship": "Oppose",
-    "smart_bias": 0.5353564785703799,
-    "retail_bias": -0.9243327569006003,
-    "dii_bias": -0.5376132593417591,
-    "smart_retail_divergence": 1.4596892354709803,
-    "smart_dii_divergence": 1.072969737912139,
+    "smart_bias": 0.3178099327964919,
+    "retail_bias": -0.7819037038124231,
+    "dii_bias": -0.7431227519384386,
+    "smart_retail_divergence": 1.099713636608915,
+    "smart_dii_divergence": 1.0609326847349305,
     "smart_retail_state": "SmartBullRetailBear"
   }
 }
