@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T04:21:20.6217579+00:00",
+  "generated_at_utc": "2026-12-30T15:16:32.7095659+00:00",
   "lookback_hours": 168,
   "items": [
     {
@@ -8,23 +8,23 @@
       "category": "MonetaryMacro",
       "impact": "High",
       "sentiment": "Neutral",
-      "headline": "Money Market Operations as on December 29, 2026",
+      "headline": "RBI releases the Financial Stability Report, December 2026",
       "why_it_matters": "Could affect rates, banking liquidity, bond yields and rate-sensitive sectors.",
       "source": "RBI",
-      "published_at_utc": "2026-12-30T03:30:00+00:00",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284"
+      "published_at_utc": "2026-12-30T10:30:00+00:00",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288"
     },
     {
       "rank": 2,
       "scope": "India",
       "category": "MonetaryMacro",
       "impact": "High",
-      "sentiment": "Mixed",
-      "headline": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies \u2013 Branch Authorisation) Second Amendment Directions",
+      "sentiment": "Neutral",
+      "headline": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
       "why_it_matters": "Could affect rates, banking liquidity, bond yields and rate-sensitive sectors.",
       "source": "RBI",
-      "published_at_utc": "2026-12-29T11:40:00+00:00",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278"
+      "published_at_utc": "2026-12-30T08:30:00+00:00",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64286"
     },
     {
       "rank": 3,
@@ -32,11 +32,23 @@
       "category": "IndiaPolicyRegulation",
       "impact": "High",
       "sentiment": "Neutral",
-      "headline": "Advertisement Code for Online Bond Platform Providers (OBPPs)",
+      "headline": "Order in Respect of Wealth Factor Proprietor Mr. Snehil Sharma",
       "why_it_matters": "Could affect market structure, derivatives positioning or investor behavior.",
       "source": "SEBI",
-      "published_at_utc": "2026-12-28T18:30:00+00:00",
-      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html"
+      "published_at_utc": "2026-12-29T18:30:00+00:00",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-wealth-factor-proprietor-mr-snehil-sharma_106538.html"
+    },
+    {
+      "rank": 4,
+      "scope": "India",
+      "category": "IndiaPolicyRegulation",
+      "impact": "High",
+      "sentiment": "Mixed",
+      "headline": "Securities and Exchange Board of India (Employees\u0027 Service) (Third Amendment) Regulations, 2026",
+      "why_it_matters": "Could affect market structure, derivatives positioning or investor behavior.",
+      "source": "SEBI",
+      "published_at_utc": "2026-12-29T18:30:00+00:00",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-third-amendment-regulations-2026_106531.html"
     }
   ]
 }
