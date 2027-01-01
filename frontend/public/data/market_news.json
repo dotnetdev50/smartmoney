@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T04:21:42.2243402+00:00",
+  "generated_at_utc": "2027-01-01T15:15:48.7497367+00:00",
   "lookback_hours": 168,
   "items": [
     {
@@ -19,12 +19,12 @@
       "scope": "India",
       "category": "IndiaPolicyRegulation",
       "impact": "High",
-      "sentiment": "Mixed",
-      "headline": "Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026",
+      "sentiment": "Neutral",
+      "headline": "Conviction by the Special Court in the prosecution cases",
       "why_it_matters": "Could affect market structure, derivatives positioning or investor behavior.",
       "source": "SEBI",
-      "published_at_utc": "2026-12-30T18:30:00+00:00",
-      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-issue-of-capital-and-disclosure-requirements-second-amendment-regulations-2026_106564.html"
+      "published_at_utc": "2026-12-31T18:30:00+00:00",
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/jan-2027/conviction-by-the-special-court-in-the-prosecution-cases_106615.html"
     },
     {
       "rank": 3,
@@ -32,11 +32,11 @@
       "category": "IndiaPolicyRegulation",
       "impact": "High",
       "sentiment": "Mixed",
-      "headline": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026",
+      "headline": "Removal of Additional Disclosure Framework",
       "why_it_matters": "Could affect market structure, derivatives positioning or investor behavior.",
       "source": "SEBI",
-      "published_at_utc": "2026-12-30T18:30:00+00:00",
-      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-fourth-amendment-regulations-2026_106562.html"
+      "published_at_utc": "2026-12-31T18:30:00+00:00",
+      "url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html"
     }
   ]
 }
