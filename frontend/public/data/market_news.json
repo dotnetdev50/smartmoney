@@ -1,33 +1,21 @@
 {
-  "generated_at_utc": "2026-12-31T16:16:50.5329333+00:00",
+  "generated_at_utc": "2027-01-01T04:21:42.2243402+00:00",
   "lookback_hours": 168,
   "items": [
     {
       "rank": 1,
-      "scope": "India",
+      "scope": "Global",
       "category": "MonetaryMacro",
       "impact": "High",
       "sentiment": "Neutral",
-      "headline": "Final redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for final redemption of SGB 2018-19 Series-IV due on January 01, 2027",
-      "why_it_matters": "Could affect rates, banking liquidity, bond yields and rate-sensitive sectors.",
-      "source": "RBI",
-      "published_at_utc": "2026-12-31T12:45:00+00:00",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64305"
+      "headline": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "why_it_matters": "Could influence global yields, dollar strength, foreign flows and Indian risk sentiment.",
+      "source": "Federal Reserve",
+      "published_at_utc": "2026-12-30T19:00:00+00:00",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
     },
     {
       "rank": 2,
-      "scope": "India",
-      "category": "MonetaryMacro",
-      "impact": "High",
-      "sentiment": "Neutral",
-      "headline": "Data on India\u2019s Invisibles for Second Quarter (July-September) of 2026-27",
-      "why_it_matters": "Could affect rates, banking liquidity, bond yields and rate-sensitive sectors.",
-      "source": "RBI",
-      "published_at_utc": "2026-12-31T12:25:00+00:00",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64303"
-    },
-    {
-      "rank": 3,
       "scope": "India",
       "category": "IndiaPolicyRegulation",
       "impact": "High",
@@ -39,7 +27,7 @@
       "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-issue-of-capital-and-disclosure-requirements-second-amendment-regulations-2026_106564.html"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "scope": "India",
       "category": "IndiaPolicyRegulation",
       "impact": "High",
